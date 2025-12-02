@@ -6,10 +6,11 @@ export default function Page() {
   return (
     <>
       <Navbar />
-      <Footer />
+
       <div className="pt-20 min-h-screen bg-gray-50">
         <AboutPageComponent />
       </div>
+      <Footer />
     </>
   );
 }

@@ -6,7 +6,7 @@ export default function Home() {
   return (
     <div>
       <Navbar />
-      <Footer />
+      
       <div className="min-h-screen bg-white flex items-center justify-center px-6">
         <div className="text-center space-y-6">
 
@@ -36,6 +36,7 @@ export default function Home() {
 
         </div>
       </div>
+      <Footer />
     </div>
   );
 }
